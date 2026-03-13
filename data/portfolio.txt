@@ -1,0 +1,24 @@
+User:Trader
+Balance:10000
+
+AAPL,5
+TSLA,2
+GOOG,1
+
+| Line            | Meaning           |
+| --------------- | ----------------- |
+| `User:Trader`   | Username          |
+| `Balance:10000` | Available money   |
+| `AAPL,5`        | 5 shares of Apple |
+| `TSLA,2`        | 2 shares of Tesla |
+| `GOOG,1`        | 1 share of Google |
+
+
+STOCK_SYMBOL,QUANTITY
+
+AAPL,10
+TSLA,4
+GOOG,3
+
+User:Trader
+Balance:10000
